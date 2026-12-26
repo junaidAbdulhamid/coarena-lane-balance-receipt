@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "block_id": "catalog",
+      "task_revision": "r1"
+    },
+    {
+      "block_id": "hours",
+      "task_revision": "r1"
+    },
+    {
+      "block_id": "renewal",
+      "task_revision": "r1"
+    },
+    {
+      "block_id": "hold-list",
+      "task_revision": "r1"
+    }
+  ],
+  "votes": [
+    {
+      "block_id": "catalog",
+      "task_revision": "r1",
+      "vote_id": "vote-1",
+      "judge_id": "judge-1",
+      "left": "A",
+      "winner": "left",
+      "blind": true,
+      "completed": true,
+      "trusted": true,
+      "left_budget": 10,
+      "right_budget": 10
+    },
+    {
+      "block_id": "catalog",
+      "task_revision": "r1",
+      "vote_id": "vote-2",
+      "judge_id": "judge-2",
+      "left": "B",
+      "winner": "right",
+      "blind": true,
+      "completed": true,
+      "trusted": true,
+      "left_budget": 10,
+      "right_budget": 10
+    },
+    {
+      "block_id": "hours",
+      "task_revision": "r1",
+      "vote_id": "vote-3",
+      "judge_id": "judge-3",
+      "left": "A",
+      "winner": "left",
+      "blind": true,
+      "completed": true,
+      "trusted": true,
+      "left_budget": 10,
+      "right_budget": 10
+    },
+    {
+      "block_id": "hours",
+      "task_revision": "r1",
+      "vote_id": "vote-4",
+      "judge_id": "judge-4",
+      "left": "B",
+      "winner": "left",
+      "blind": true,
+      "completed": true,
+      "trusted": true,
+      "left_budget": 10,
+      "right_budget": 10
+    },
+    {
+      "block_id": "renewal",
+      "task_revision": "r1",
+      "vote_id": "vote-5",
+      "judge_id": "judge-5",
+      "left": "A",
+      "winner": "left",
+      "blind": true,
+      "completed": true,
+      "trusted": true,
+      "left_budget": 10,
+      "right_budget": 10
+    },
+    {
+      "block_id": "hold-list",
+      "task_revision": "r1",
+      "vote_id": "vote-6",
+      "judge_id": "judge-6",
+      "left": "A",
+      "winner": "left",
+      "blind": true,
+      "completed": true,
+      "trusted": true,
+      "left_budget": 10,
+      "right_budget": 10
+    }
+  ]
+}
